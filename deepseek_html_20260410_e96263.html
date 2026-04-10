@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Translation Portfolio · Video Games & Books</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background-color: #f2f4f8;
+            color: #1a2a3a;
+            line-height: 1.5;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 24px;
+            box-shadow: 0 20px 35px -10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            padding: 40px 35px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 3px solid #6c5ce7;
+            padding-bottom: 25px;
+        }
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            background: linear-gradient(135deg, #2d3e50, #6c5ce7);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+        .header .name {
+            font-size: 1.4rem;
+            font-weight: 500;
+            color: #4a5b6e;
+            margin-top: 8px;
+        }
+        .header p {
+            font-size: 1.1rem;
+            color: #4a5b6e;
+            margin-top: 10px;
+        }
+        .badge {
+            background: #e9ecef;
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            margin-top: 15px;
+            color: #2c3e66;
+        }
+
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+            background: #f8f9fd;
+            border-radius: 28px;
+            padding: 20px 30px;
+            margin-bottom: 45px;
+            border: 1px solid #e2e8f0;
+        }
+        .stat-item {
+            flex: 1;
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #2d3e50;
+        }
+        .stat-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #5c6f87;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            padding-bottom: 8px;
+            border-bottom: 3px solid #6c5ce7;
+            color: #1f2a3e;
+        }
+        .section-title span {
+            font-size: 1.9rem;
+        }
+
+        .game-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .game-table th {
+            text-align: left;
+            padding: 12px 12px;
+            background-color: #f1f3f8;
+            font-weight: 600;
+            color: #2c3e66;
+            border-bottom: 2px solid #dce3ec;
+        }
+        .game-table td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #e9edf2;
+            vertical-align: top;
+        }
+        .game-table tr:hover td {
+            background-color: #fafbff;
+        }
+        .year-col {
+            width: 70px;
+            font-weight: 600;
+            color: #2c5282;
+        }
+        .client-col {
+            width: 160px;
+            font-weight: 500;
+            color: #4a5568;
+        }
+        .subnote {
+            font-size: 0.75rem;
+            color: #7f8c8d;
+            margin-top: 4px;
+        }
+        .footer-note {
+            margin-top: 35px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #6c86a3;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 25px;
+        }
+        @media (max-width: 750px) {
+            .container { padding: 20px; }
+            .stats { flex-direction: column; text-align: center; gap: 10px; }
+            .game-table th, .game-table td { padding: 8px 6px; font-size: 0.85rem; }
+            .client-col { width: 120px; }
+        }
+
+        /* Forzar anchos uniformes en todas las tablas */
+.game-table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+.game-table th:nth-child(1),
+.game-table td:nth-child(1) {
+    width: 70px;  /* columna Año */
+}
+
+.game-table th:nth-child(2),
+.game-table td:nth-child(2) {
+    width: auto;  /* columna Nombre - ocupa el espacio restante */
+}
+
+.game-table th:nth-child(3),
+.game-table td:nth-child(3) {
+    width: 160px; /* columna Cliente - fija */
+}
+
+
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>📖 Translation Portfolio</h1>
+        <div class="name">Jesús García Corredera</div>
+        <p>Specialized translation (EN > ES) · Video game localization, technical manuals & tabletop RPGs</p>
+        <div class="badge">Portfolio based on real experience — over 90 titles published</div>
+    </div>
+
+    <div class="stats">
+        <div class="stat-item"><div class="stat-number">93+</div><div class="stat-label">Titles translated</div></div>
+        <div class="stat-item"><div class="stat-number">2002–2025</div><div class="stat-label">Experience span</div></div>
+        <div class="stat-item"><div class="stat-number">3</div><div class="stat-label">Key clients</div></div>
+    </div>
+
+    <!-- VIDEO GAMES · BETAFIX -->
+    <div class="section">
+        <div class="section-title"><span>🎮</span> Betafix Services · Video Games</div>
+        <table class="game-table">
+            <thead>
+                <tr><th>Year</th><th>Title</th><th>Client</th></tr>
+            </thead>
+            <tbody>
+                <tr><td class="year-col">2006</td><td>Dark Messiah of Might &amp; Magic</td><td class="client-col">Betafix Services</td></tr>
+                <tr><td class="year-col">2006</td><td>Heroes of Might &amp; Magic V (and expansion)</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2007</td><td>AGEOD's Civil War</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2007</td><td>Arthur y los minimoys</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2007</td><td>Patapon</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2007</td><td>Pixel Junk</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2007</td><td>Settlers VI</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2008</td><td>Crash Commando</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2008</td><td>PixelJunk Eden</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2008</td><td>Soul Calibur IV</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2009</td><td>Anno 1404</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2009</td><td>Fat Princess</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2009</td><td>Ghostbusters</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2009</td><td>Invizimals</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2009</td><td>Phineas y Ferb</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>Invizimals: Shadow Zone</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>Bloody Good Time</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>CSI Miami</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>Eat Them!</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>Home Rag Doll Kung Fu</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>Sports Champions</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>The Agency</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>The Shoot</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>Wake up club</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>Butterfly</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>M&amp;M: Heroes Kingdom</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>Start the Party!</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>Racket Sports</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2010</td><td>Girls Life: Sleepover Party</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2011</td><td>Invizimals: Lost Tribes</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2011</td><td>Blast 'Em Bunnies</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2011</td><td>Carnival Island</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2011</td><td>Driver Renegade</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2011</td><td>HoMM Clash of Heroes</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2011</td><td>Little Deviants</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2011</td><td>Medieval Moves Deadmunds Quest</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2011</td><td>We dare</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2011</td><td>Geronimo Stilton</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2012</td><td>Ecolibrium</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2012</td><td>Escape Plan</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2012</td><td>Frobisher</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2012</td><td>Hustle kings</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2012</td><td>Journey</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2012</td><td>Smart as</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2012</td><td>Tokyo Jungle</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2012</td><td>Twisted metal</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2012</td><td>Reality Fighters</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2012</td><td>T@g</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2012</td><td>Travel Bug</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2013</td><td>Invizimals: The Alliance</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2013</td><td>Invizimals: Lost Kingdom</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2013</td><td>Diggs Nightcrawler</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2013</td><td>Imaginstruments</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2013</td><td>Knack</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2013</td><td>Resogun</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2014</td><td>Invizimals: The Resistance</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2014</td><td>BigFest</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2014</td><td>Hohokum</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2014</td><td>Lemmings Touch</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2014</td><td>Oreshika</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2014</td><td>World of Warriors</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2015</td><td>Helldivers</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2016</td><td>Invizimals: Battle of the Hunters</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2016</td><td>Tumble VR</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2017</td><td>Bravo Team VR</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2017</td><td>Broadway</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2018</td><td>Animal Force</td><td>Betafix Services</td></tr>
+                <tr><td class="year-col">2020</td><td>Dreams</td><td>Betafix Services</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- VIDEO GAMES · LOCALSOFT -->
+    <div class="section">
+        <div class="section-title"><span>📱</span> Localsoft · Mobile & PC Games</div>
+        <table class="game-table">
+            <thead><tr><th>Year</th><th>Title</th><th>Client</th></tr></thead>
+            <tbody>
+                <tr><td class="year-col">2013</td><td>Hit it Rich!</td><td>Localsoft</td></tr>
+                <tr><td class="year-col">2013</td><td>Proyect Van Helsing</td><td>Localsoft</td></tr>
+                <tr><td class="year-col">2013</td><td>Shadowrun returns</td><td>Localsoft</td></tr>
+                <tr><td class="year-col">2014</td><td>Cosmonautica</td><td>Localsoft</td></tr>
+                <tr><td class="year-col">2014</td><td>Deathtrap</td><td>Localsoft</td></tr>
+                <tr><td class="year-col">2014</td><td>Knight Squad</td><td>Localsoft</td></tr>
+                <tr><td class="year-col">2015</td><td>Crime (Mafia Wars Mobile)</td><td>Localsoft</td></tr>
+                <tr><td class="year-col">2015</td><td>Van Helsing III</td><td>Localsoft</td></tr>
+                <tr><td class="year-col">2016</td><td>Dawn of Titans</td><td>Localsoft</td></tr>
+                <tr><td class="year-col">2016</td><td>Superdungeon Bros.</td><td>Localsoft</td></tr>
+                <tr><td class="year-col">2016</td><td>Wizard of Oz (mobile)</td><td>Localsoft</td></tr>
+                <tr><td class="year-col">2018</td><td>Willy Wonka Match 3</td><td>Localsoft</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- TABLETOP RPG · LA FACTORÍA DE IDEAS -->
+    <div class="section">
+        <div class="section-title"><span>🐉</span> La Factoría de Ideas · Tabletop RPGs</div>
+        <table class="game-table">
+            <thead><tr><th>Year</th><th>Title</th><th>Client</th></tr></thead>
+            <tbody>
+                <tr><td class="year-col">2002</td><td>Demon God's Fane</td><td>La Factoría de Ideas</td></tr>
+                <tr><td class="year-col">2002</td><td>The Book of Eldritch Might</td><td>La Factoría de Ideas</td></tr>
+                <tr><td class="year-col">2003</td><td>Rokugan. Oriental Adventures</td><td>La Factoría de Ideas</td></tr>
+                <tr><td class="year-col">2003</td><td>Call of Cthulhu. The London Guidebook (1920s)</td><td>La Factoría de Ideas</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- COMPUTING AND DESIGN BOOKS · SEVEN SERVICIOS INTEGRALES -->
+    <div class="section">
+        <div class="section-title"><span>⚙️</span> Seven Servicios Integrales · Computing and Design</div>
+        <table class="game-table">
+            <thead><tr><th>Year</th><th>Book Title</th><th>Client</th></tr></thead>
+            <tbody>
+                <tr><td class="year-col">2002</td><td>La Biblia de C#</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2002</td><td>Edición de vídeo con Adobe Premiere 6.5</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2002</td><td>Java2 J2SE 1.4</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2003</td><td>La Biblia de Macromedia Studio MX</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2003</td><td>El libro de Excel 2003</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2003</td><td>Excel 2003. Programación con VBA</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2004</td><td>AutoCAD 2005 y AutoCAD LT 2005</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2004</td><td>El ordenador personal - Problemas y soluciones</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2004</td><td>Problemas y soluciones. Hardware</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2004</td><td>O’Reilly. Curso de Ruby</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2005</td><td>Introducción a Redes</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2005</td><td>Publicidad mediante el diseño</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2005</td><td>Domótica. Los mejores trucos</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2005</td><td>Linux. Guía de administradores de redes</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2005</td><td>Diseño. Photoshop CS2 para la Web</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2005</td><td>Medios digitales. Premiere Elements 2.0</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2006</td><td>Linux. Guía de administradores de redes (2nd ed?)</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2006</td><td>Redes locales. Problemas y soluciones</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2006</td><td>Programación con ASP.NET 2.0</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2006</td><td>Hacker y seguridad. Superutilidades Hackers</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2007</td><td>Manual fundamental de Windows Vista</td><td>Seven Servicios Integrales</td></tr>
+                <tr><td class="year-col">2008</td><td>Hacking el arte del exploit</td><td>Seven Servicios Integrales</td></tr>
+            </tbody>
+        </table>
+        <div class="subnote">.</div>
+    </div>
+
+    <div class="footer-note">
+        🌍 Specialized translation (EN > ES) · Game localization, technical manuals & tabletop RPGs.<br>
+        Portfolio based on real experience — over 90 titles published.<br>
+        <em>Some projects are games as a service, with development extending over several years. The project start date is indicated.</em>
+    </div>
+</div>
+</body>
+</html>
